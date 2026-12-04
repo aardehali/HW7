@@ -6,7 +6,7 @@ Due: Wed 9 Dec, 13:00
 - [ ] M3 The current test
 - [ ] M4 Boss: why g = 2
 
-XP: 35 | Level 1 | Badges: none
+XP: 45 | Level 2 | Badges: none
 
 Progress:
 - Kickoff completed (+5 XP for showing up).
@@ -16,6 +16,7 @@ Progress:
 - Explained that changing the external photon polarization representative by epsilon^mu -> epsilon^mu + alpha p^mu must leave the complete physical amplitude unchanged (+20 XP for a clear physical explanation).
 - Clarified that this does not assume M_mu itself is gauge invariant; the Ward identity constrains the complete amplitude, and need not hold diagram by diagram.
 - QUEST_LOG.md committed to GitHub (+10 XP).
+- QUEST_LOG.md updated and committed again after the gauge-invariance discussion (+10 XP).
 
 Open question:
 What does the first-order expansion of epsilon_L - p/m show after the leading p/m piece is removed, and why does that make the longitudinal contribution harmless?
