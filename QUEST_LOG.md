@@ -6,13 +6,15 @@ Due: Wed 9 Dec, 13:00
 - [ ] M3 The current test
 - [ ] M4 Boss: why g = 2
 
-XP: 15 | Level 1 | Badges: none
+XP: 35 | Level 1 | Badges: none
 
 Progress:
 - Kickoff completed (+5 XP for showing up).
 - Identified that the transverse polarization epsilon_1 is unchanged as m -> 0.
 - Connected the potentially divergent longitudinal polarization to the amplitude M_mu epsilon^mu.
-- Identified the key conservation condition: p^mu M_mu = 0 (equivalently p_mu M^mu = 0). With upper-index components, this is E M^0 - k M^3 = 0.
+- Identified the Ward identity: p^mu M_mu = 0 (equivalently p_mu M^mu = 0). With upper-index components, this is E M^0 - k M^3 = 0.
+- Explained that changing the external photon polarization representative by epsilon^mu -> epsilon^mu + alpha p^mu must leave the complete physical amplitude unchanged (+20 XP for a clear physical explanation).
+- Clarified that this does not assume M_mu itself is gauge invariant; the Ward identity constrains the complete amplitude, and need not hold diagram by diagram.
 - QUEST_LOG.md committed to GitHub (+10 XP).
 
 Open question:
